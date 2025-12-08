@@ -3,15 +3,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Cadastro de Clientes - CrudCrud</title>
+    <title>Clientes - CrudCrud + Módulos</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
     <h1>Cadastro de Clientes</h1>
 
-    <!-- Formulário para cadastrar -->
-    <form id="clienteForm">
+    <form id="formCliente">
         <input type="text" id="nome" placeholder="Nome" required>
         <input type="email" id="email" placeholder="E-mail" required>
         <button type="submit">Cadastrar</button>
@@ -20,6 +19,7 @@
     <h2>Clientes cadastrados</h2>
     <div id="listaClientes"></div>
 
-    <script src="scripts.js"></script>
+    <!-- Importando o módulo principal -->
+    <script type="module" src="js/app.js"></script>
 </body>
 </html>
